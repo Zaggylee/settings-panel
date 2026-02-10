@@ -1,0 +1,116 @@
+React TS Final Workshop
+
+You are going to build a Settings Panel similar to what you see in real applications
+The app will allow a user to:
+Navigate between different settings sections using tabs
+
+
+Update user preferences in real time
+
+
+See all changes reflected immediately
+
+
+View a summary of the current configuration
+
+
+Everything will be built using React + TypeScript, with a strong focus on type safety and clean component design.
+
+🔹 Part 1 — Data Modeling
+Tasks
+Create TypeScript types to represent:
+
+
+Tab names
+
+
+User settings
+
+
+Settings should include for example :
+
+
+username
+
+
+theme (light / dark)
+
+
+notifications (on / off)
+
+
+twoFactorAuth (on / off)
+
+
+Ensure invalid values are rejected by TypeScript
+
+
+
+🔹 Part 2 — Tabs System
+Tasks
+Create a tab navigation component
+
+
+Store the active tab in state
+
+
+Restrict the active tab value using TypeScript
+
+
+Highlight the active tab visually
+
+
+
+
+🔹 Part 3 — Conditional Rendering
+Tasks
+Display different content based on the active tab
+
+
+Ensure TypeScript prevents invalid tab cases
+
+
+Avoid duplicate UI logic
+
+
+
+🔹 Part 4 — Controlled Settings Inputs
+Tasks
+Create inputs for updating settings
+
+
+Bind input values to state
+
+
+Ensure input changes update state immutably
+
+
+Prevent incorrect data types from being assigned
+
+
+
+🔹 Part 5 — Props & Component Structure
+Tasks
+Split the UI into reusable components
+
+
+Pass settings and handlers using typed props
+
+
+Ensure TypeScript enforces correct prop usage
+
+
+
+
+
+
+
+🔹 Part 6 — Settings Summary Panel
+Tasks
+Display a summary of current settings
+
+
+Ensure displayed values always match state
+
+
+Use TypeScript to prevent missing or undefined data
